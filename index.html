@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08100D">
+  <meta name="description" content="Декабрьский лес — тихий адвент-календарь на 31 день с тёплыми письмами. Один огонёк в день.">
+  <title>Декабрьский лес — адвент-календарь</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+  <svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-branch" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21V4"/>
+      <path d="M12 8 7 5M12 8l5-3"/>
+      <path d="M12 12 6.5 9M12 12l5.5-3"/>
+      <path d="M12 16 6 13M12 16l6-3"/>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+    </symbol>
+    <symbol id="icon-stars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3 1.2 3.8L17 8l-3.8 1.2L12 13l-1.2-3.8L7 8l3.8-1.2Z"/>
+      <path d="M19 15v4M17 17h4"/>
+      <path d="M5 16v3M3.5 17.5h3"/>
+    </symbol>
+    <symbol id="icon-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3c2.5 3 5.5 5.4 5.5 9a5.5 5.5 0 0 1-11 0c0-3.6 3-6 5.5-9Z"/>
+      <path d="M9.5 14.5a2.5 2.5 0 0 0 5 0c0-1.5-1.2-2.6-2.5-4-1.3 1.4-2.5 2.5-2.5 4Z"/>
+    </symbol>
+  </svg>
+
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="site-header__icons" aria-hidden="true">
+      <svg class="icon"><use href="#icon-branch"/></svg>
+      <svg class="icon"><use href="#icon-moon"/></svg>
+      <svg class="icon"><use href="#icon-stars"/></svg>
+    </div>
+    <h1 class="site-header__title">Декабрьский лес</h1>
+    <p class="site-header__subtitle">Тридцать один тихий огонёк в окне лесной хижины. Зажигай по одному в день — и читай тёплые письма.</p>
+    <p id="progress" class="progress" role="status">Зажжено огоньков: 0 из 31</p>
+  </header>
+
+  <main class="site-main">
+    <section aria-label="Дни декабря">
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p id="sync-status" class="site-footer__status"></p>
+    <button id="reset-progress" type="button" class="reset-button" hidden>Сбросить прогресс</button>
+    <p class="site-footer__note">декабрь · тишина · тёплый свет</p>
+  </footer>
+
+  <dialog id="letter" class="letter-dialog" aria-labelledby="letter-title">
+    <article class="letter">
+      <header class="letter__header">
+        <div id="letter-scene" class="scene" aria-hidden="true"></div>
+        <p class="letter__day">
+          <svg class="icon letter__flame" aria-hidden="true"><use href="#icon-flame"/></svg>
+          <span id="letter-day"></span>
+        </p>
+        <h2 id="letter-title" class="letter__title"></h2>
+      </header>
+      <div id="letter-body" class="letter__body"></div>
+      <footer class="letter__footer">
+        <a id="letter-link" class="letter__link" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+        <button id="letter-close" type="button" class="letter__close">Закрыть</button>
+      </footer>
+    </article>
+  </dialog>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

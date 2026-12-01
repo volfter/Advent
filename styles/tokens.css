@@ -1,0 +1,63 @@
+:root {
+  /* Палитра «тихий ночной северный лес» */
+  --color-night-top: #08100D;
+  --color-night-mid: #11211B;
+  --color-night-bottom: #0A1411;
+
+  --color-moss: rgba(22, 39, 33, 0.72);
+  --color-moss-border: rgba(255, 255, 255, 0.08);
+  --color-moon: rgba(234, 239, 234, 0.4);
+
+  --color-amber: #E09F5A;
+  --color-amber-glow: rgba(224, 159, 90, 0.25);
+  --color-amber-soft: rgba(224, 159, 90, 0.12);
+  --color-amber-border: rgba(224, 159, 90, 0.55);
+
+  --color-text: #EAEFEA;
+  --color-text-muted: #8A9E94;
+
+  --color-paper: #F4EFE6;
+  --color-ink: #192620;
+  --color-ink-muted: #4C5B52;
+  --color-paper-line: rgba(25, 38, 32, 0.14);
+
+  /* Типографика */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+
+  --text-hero: clamp(2.4rem, 4vw + 1.2rem, 4rem);
+  --text-title: clamp(1.6rem, 1.6vw + 1rem, 2.2rem);
+  --text-body: clamp(1rem, 0.4vw + 0.9rem, 1.125rem);
+  --text-small: 0.875rem;
+  --text-day: clamp(1.7rem, 2vw + 0.9rem, 2.6rem);
+
+  /* Отступы */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  /* Радиусы */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Тени и свечение */
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-amber: 0 0 22px var(--color-amber-glow);
+  --shadow-moon: 0 0 0 1px var(--color-moon), 0 14px 30px rgba(0, 0, 0, 0.45);
+  --shadow-paper: 0 24px 60px rgba(0, 0, 0, 0.5);
+
+  /* Движение */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-med: 320ms;
+
+  /* Раскладка */
+  --content-max: 1120px;
+  --card-blur: 8px;
+}
