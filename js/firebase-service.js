@@ -1,10 +1,11 @@
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT.appspot.com',
-  messagingSenderId: 'YOUR_SENDER_ID',
-  appId: 'YOUR_APP_ID',
+  apiKey: "AIzaSyDkrGag5Wrxqs1I1cK7XBCky6n2J6pGW4s",
+  authDomain: "advent-87ca4.firebaseapp.com",
+  projectId: "advent-87ca4",
+  storageBucket: "advent-87ca4.firebasestorage.app",
+  messagingSenderId: "137012624841",
+  appId: "1:137012624841:web:f124f3880e5c4b97137c18",
+  measurementId: "G-XLH34TXZ07"
 };
 
 const SDK_VERSION = '10.14.1';
